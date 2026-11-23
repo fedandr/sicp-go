@@ -1,0 +1,7 @@
+;; sicp 1.34
+
+(define (f g) (g 2))
+(display (f f))
+
+;; (f f) causes an error "attempt to apply non-procedure"
+;; since (f f) -> (f 2) -> (2 2) and 2 is not a procedure
